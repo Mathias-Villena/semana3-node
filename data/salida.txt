@@ -1,0 +1,3 @@
+Primera línea escrita por streams
+Segunda línea escrita por streams
+Última línea y cierre del stream
